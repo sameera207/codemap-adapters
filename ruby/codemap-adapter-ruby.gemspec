@@ -9,7 +9,7 @@ Gem::Specification.new do |spec|
   spec.description = "Reports constant references (Zeitwerk naming), requires and Rails associations, " \
                      "and method signatures, in the @codemap/contract JSON protocol."
   spec.authors = ["Sameera Gayan"]
-  spec.homepage = "https://github.com/sameera207/codemap"
+  spec.homepage = "https://github.com/sameera207/codemap-adapters"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.0"
 

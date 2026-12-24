@@ -1,0 +1,7 @@
+node_modules/
+dist/
+bundle/
+out/
+*.gem
+*.log
+.DS_Store

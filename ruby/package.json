@@ -1,13 +1,20 @@
 {
-  "name": "@codemap/adapter-ruby",
+  "name": "codemap-adapter-ruby",
   "version": "0.1.0",
-  "description": "Ruby/Rails adapter, built on Prism. Workspace package only so the repo's test run covers it; it ships as the codemap-adapter-ruby gem.",
+  "description": "Codemap adapter for Ruby and Rails, built on Prism",
   "private": true,
   "type": "module",
   "scripts": {
     "test": "node test/run-ruby.mjs && vitest run"
   },
   "devDependencies": {
-    "@codemap/contract": "workspace:^"
+    "@codemap/contract": "file:../vendor/codemap-contract-0.3.4.tgz"
+  },
+  "bin": {
+    "codemap-adapter-ruby": "bin/codemap-adapter-ruby"
+  },
+  "adapter": {
+    "exe/codemap-adapter-ruby": "bin/codemap-adapter-ruby",
+    "lib": "lib"
   }
 }

@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { extractEdges } from "../src/edges.js";
 import { extractSignatures } from "../src/signatures.js";
 
-const fixture = fileURLToPath(new URL("../../../fixtures/node-sample", import.meta.url));
+const fixture = fileURLToPath(new URL("./fixtures/node-sample", import.meta.url));
 
 describe("node adapter", () => {
   it("extracts file and package edges with lines", () => {

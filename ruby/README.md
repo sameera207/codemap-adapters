@@ -23,8 +23,7 @@ adapters:
 
 Codemap finds the adapter in this order:
 
-1. **Installed with Codemap:** the release installer and `pnpm install:local` put it in
-   `~/.codemap/adapters/ruby@<version>/`. Nothing else to install.
+1. **Installed by Codemap:** `codemap adapters install` puts it in `~/.codemap/adapters/ruby@<version>/`.
 2. **As a gem:** `gem install codemap-adapter-ruby` puts `codemap-adapter-ruby` on your PATH.
 3. **Through Bundler:** add it to the project's Gemfile and point the config at `bundle exec`:
 
@@ -72,6 +71,6 @@ mode through Packwerk.
 
 ```sh
 ruby -Ilib -Itest -e 'Dir["test/**/*_test.rb"].each { |f| require File.expand_path(f) }'
-pnpm --filter @codemap/adapter-ruby test   # the same, plus the @codemap/contract conformance suite
+pnpm --filter codemap-adapter-ruby test   # the same, plus the @codemap/contract conformance suite
 gem build codemap-adapter-ruby.gemspec
 ```

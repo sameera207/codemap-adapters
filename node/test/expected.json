@@ -1,5 +1,5 @@
 {
-  "root": "../../../fixtures/node-sample",
+  "root": "fixtures/node-sample",
   "edges": [
     {"from":"src/orders/checkout.ts","to":"src/payments/charge.ts","kind":"import","line":1},
     {"from":"src/orders/checkout.ts","to":"src/notifications/email.ts","kind":"import","line":2},

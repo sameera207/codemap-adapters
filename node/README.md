@@ -1,7 +1,7 @@
-# @codemap/adapter-node
+# codemap-adapter-node
 
-Reference Node/TypeScript adapter, built on the TypeScript compiler API. It ships with Codemap; other
-languages' adapters live in the shared `codemap-adapters` repo (D16).
+Codemap adapter for JavaScript and TypeScript, built on the TypeScript compiler API. Install it with
+`codemap adapters install` in a project whose `.codemap/config.yaml` lists `node@^0.1`.
 
 ```sh
 codemap-adapter-node describe

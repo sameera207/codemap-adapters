@@ -6,7 +6,7 @@ const path = (p: string) => fileURLToPath(new URL(p, import.meta.url));
 const { root, expected } = readExpected(path("expected.json"));
 
 describe("adapter contract", () => {
-  it.each(runConformance([process.execPath, path("../dist/cli.js")], root, expected))("$name", ({ problems }) => {
+  it.each(runConformance([process.execPath, path("../bundle/adapter.mjs")], root, expected))("$name", ({ problems }) => {
     expect(problems).toEqual([]);
   });
 });

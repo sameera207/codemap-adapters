@@ -1,20 +1,23 @@
 {
-  "name": "@codemap/adapter-node",
+  "name": "codemap-adapter-node",
   "version": "0.1.0",
-  "description": "Reference Node/TypeScript adapter. Ships with Codemap.",
+  "description": "Codemap adapter for Node and TypeScript, built on the TypeScript compiler API",
+  "private": true,
   "type": "module",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc -p .",
-    "test": "vitest run",
-    "bundle": "node ../../scripts/bundle.mjs src/cli.ts bundle/adapter.mjs"
+    "build": "tsc -p . && node ../scripts/bundle.mjs src/cli.ts bundle/adapter.mjs",
+    "test": "vitest run"
   },
   "dependencies": {
-    "@codemap/contract": "workspace:^",
     "typescript": "^5.6"
   },
+  "devDependencies": {
+    "@codemap/contract": "file:../vendor/codemap-contract-0.3.4.tgz"
+  },
   "bin": {
-    "codemap-adapter-node": "./dist/cli.js"
+    "codemap-adapter-node": "adapter.mjs"
+  },
+  "adapter": {
+    "bundle/adapter.mjs": "adapter.mjs"
   }
 }
