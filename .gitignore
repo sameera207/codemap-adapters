@@ -1,6 +1,7 @@
 node_modules/
 dist/
 bundle/
+__pycache__/
 out/
 *.gem
 *.log

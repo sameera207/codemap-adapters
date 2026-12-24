@@ -22,7 +22,7 @@ export function packageAdapter(name) {
   const stage = mkdtempSync(join(tmpdir(), "codemap-adapter-"));
   try {
     const pkg = join(stage, "package");
-    for (const [from, to] of Object.entries(m.adapter)) cpSync(join(repo, name, from), join(pkg, to), { recursive: true });
+    for (const [from, to] of Object.entries(m.adapter)) cpSync(join(repo, name, from), join(pkg, to), { recursive: true, filter: (f) => !f.endsWith("__pycache__") });
     cpSync(join(repo, name, "README.md"), join(pkg, "README.md"));
     cpSync(join(repo, "LICENSE"), join(pkg, "LICENSE"));
     const { version, description, type, bin } = m;

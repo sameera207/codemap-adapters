@@ -6,6 +6,7 @@ project's code refers to, as JSON. Codemap compares that with the project's arch
 | Adapter | Language | Built on | Needs |
 |---|---|---|---|
 | [`node`](node/README.md) | JavaScript, TypeScript | TypeScript compiler API | Node 20+ |
+| [`python`](python/README.md) | Python | `ast`, Python's own parser | Python 3.9+ |
 | [`ruby`](ruby/README.md) | Ruby, Rails | Prism | Ruby 3.0+ with prism 1.0+ |
 
 ## Install
@@ -15,6 +16,7 @@ List the adapters a project uses in its `.codemap/config.yaml`, then install the
 ```yaml
 adapters:
   - node@^0.1
+  - python@^0.1
   - ruby@^0.1
 ```
 

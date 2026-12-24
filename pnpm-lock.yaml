@@ -34,6 +34,12 @@ importers:
         specifier: file:../vendor/codemap-contract-0.3.4.tgz
         version: file:vendor/codemap-contract-0.3.4.tgz
 
+  python:
+    devDependencies:
+      '@codemap/contract':
+        specifier: file:../vendor/codemap-contract-0.3.4.tgz
+        version: file:vendor/codemap-contract-0.3.4.tgz
+
   ruby:
     devDependencies:
       '@codemap/contract':

@@ -1,0 +1,20 @@
+{
+  "name": "codemap-adapter-python",
+  "version": "0.1.0",
+  "description": "Codemap adapter for Python, built on the standard library's ast",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "python3 -B -m unittest discover -s test && vitest run"
+  },
+  "devDependencies": {
+    "@codemap/contract": "file:../vendor/codemap-contract-0.3.4.tgz"
+  },
+  "bin": {
+    "codemap-adapter-python": "bin/codemap-adapter-python"
+  },
+  "adapter": {
+    "bin/codemap-adapter-python": "bin/codemap-adapter-python",
+    "codemap_adapter_python": "codemap_adapter_python"
+  }
+}

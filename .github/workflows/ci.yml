@@ -21,8 +21,16 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.4"
+      # The oldest Python the adapter supports; a second run below uses the newest.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
       - run: ruby -e 'require "prism"; puts Prism::VERSION'
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
       - run: pnpm test
       - run: pnpm run package
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: pnpm --filter codemap-adapter-python test
