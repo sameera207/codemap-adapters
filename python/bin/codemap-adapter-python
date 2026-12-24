@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""codemap-adapter-python: one command per run, JSON on stdout, diagnostics on stderr."""
+import os
+import sys
+
+# Leave no __pycache__ in ~/.codemap, which `codemap adapters install` owns.
+sys.dont_write_bytecode = True
+here = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+sys.path.insert(0, here)
+
+from codemap_adapter_python.cli import main  # noqa: E402
+
+sys.exit(main(sys.argv[1:]))

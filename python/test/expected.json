@@ -1,0 +1,39 @@
+{
+  "root": "fixtures/shop",
+  "edges": [
+    {"from":"scripts/enqueue.py","package":"docker","kind":"package","line":1},
+    {"from":"scripts/enqueue.py","to":"worker/tasks/email.py","kind":"import","line":2},
+    {"from":"services/a/tests/test_a.py","to":"services/a/app/models.py","kind":"import","line":1},
+    {"from":"services/b/main.py","to":"services/b/app/models.py","kind":"import","line":1},
+    {"from":"src/shop/billing/__init__.py","to":"src/shop/billing/charge.py","kind":"import","line":1},
+    {"from":"src/shop/billing/charge.py","package":"importlib","kind":"package","line":1},
+    {"from":"src/shop/billing/charge.py","package":"os","kind":"package","line":2},
+    {"from":"src/shop/billing/charge.py","package":"stripe","kind":"package","line":2},
+    {"from":"src/shop/billing/charge.py","package":"typing","kind":"package","line":3},
+    {"from":"src/shop/billing/charge.py","to":"src/shop/billing/gateway.py","kind":"import","line":5},
+    {"from":"src/shop/billing/charge.py","to":"src/shop/orders/models.py","kind":"type-import","line":8},
+    {"from":"src/shop/billing/charge.py","to":"src/shop/orders/__init__.py","kind":"import","line":10},
+    {"from":"src/shop/billing/charge.py","to":"src/shop/orders/models.py","kind":"import","line":16},
+    {"from":"src/shop/billing/charge.py","to":"src/shop/reports/daily.py","kind":"dynamic-import","line":17},
+    {"from":"src/shop/billing/gateway.py","package":"yaml","kind":"package","line":1},
+    {"from":"src/shop/orders/models.py","to":"src/shop/billing/charge.py","kind":"import","line":1},
+    {"from":"src/shop/orders/models.py","to":"src/shop/billing/gateway.py","kind":"import","line":1},
+    {"from":"src/shop/orders/models.py","to":"src/shop/billing/gateway.py","kind":"import","line":2},
+    {"from":"src/shop/orders/models.py","to":"src/shop/reports/daily.py","kind":"import","line":5},
+    {"from":"src/shop/orders/models.py","to":"src/shop/billing/gateway.py","kind":"import","line":6},
+    {"from":"src/shop/reports/daily.py","to":"src/shop/__init__.py","kind":"import","line":2},
+    {"from":"src/shop/reports/daily.py","to":"src/shop/reports/format.py","kind":"import","line":3},
+    {"from":"tests/test_orders.py","to":"src/shop/orders/models.py","kind":"import","line":1},
+    {"from":"tests/test_orders.py","to":"tests/conftest.py","kind":"import","line":2},
+    {"from":"tools/run.py","to":"tools/helper.py","kind":"import","line":1},
+    {"from":"tools/run.py","package":"platform","kind":"package","line":2},
+    {"from":"tools/run.py","to":"src/shop/orders/models.py","kind":"import","line":3},
+    {"from":"tools/run.py","package":"missing","kind":"package","line":4},
+    {"from":"worker/start.py","to":"worker/tasks/email.py","kind":"import","line":1}
+  ],
+  "signatures": [
+    {"file":"src/shop/billing/charge.py","symbol":"charge","signatures":[{"name":"charge","params":[{"name":"order","kind":"req"},{"name":"amount","kind":"req"},{"name":"currency","kind":"opt"},{"name":"notes","kind":"rest"},{"name":"key","kind":"keyreq"},{"name":"retries","kind":"key"},{"name":"options","kind":"keyrest"}],"arity":2}]},
+    {"file":"src/shop/billing/charge.py","symbol":"Charge","signatures":[{"name":"__init__","params":[{"name":"order","kind":"req"},{"name":"amount","kind":"opt"}],"arity":1},{"name":"build","params":[{"name":"order","kind":"req"}],"arity":1},{"name":"currencies","params":[{"name":"region","kind":"req"}],"arity":1},{"name":"call","params":[{"name":"key","kind":"keyreq"}],"arity":0}]},
+    {"file":"src/shop/billing/charge.py","symbol":"Charge._retry","signatures":[{"name":"_retry","params":[{"name":"times","kind":"req"}],"arity":1}]}
+  ]
+}
