@@ -13,6 +13,13 @@
         "sha256": "f573ac3af280d62c4efbeafea5d2478fc03048df3dff7c6753bc1c12d4c5ad9d",
         "contract": 1
       }
+    },
+    "python": {
+      "0.1.0": {
+        "url": "https://github.com/sameera207/codemap-adapters/releases/download/python-v0.1.0/codemap-adapter-python-0.1.0.tgz",
+        "sha256": "86d1586c0e88a4eb77655479904c1450fbde2ad02903d415ee992594d23032f5",
+        "contract": 1
+      }
     }
   }
 }
