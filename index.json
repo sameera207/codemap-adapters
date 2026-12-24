@@ -6,6 +6,13 @@
         "sha256": "43512a13f0b1c0a3c9f7870b4bf9bcca0d49c1ee3d8350d2b26a8ba4b4da0cc5",
         "contract": 1
       }
+    },
+    "ruby": {
+      "0.1.0": {
+        "url": "https://github.com/sameera207/codemap-adapters/releases/download/ruby-v0.1.0/codemap-adapter-ruby-0.1.0.tgz",
+        "sha256": "f573ac3af280d62c4efbeafea5d2478fc03048df3dff7c6753bc1c12d4c5ad9d",
+        "contract": 1
+      }
     }
   }
 }
